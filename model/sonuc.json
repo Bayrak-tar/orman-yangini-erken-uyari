@@ -1,0 +1,94 @@
+{
+  "fotograf": {
+    "mAP50": 0.6471,
+    "mAP50-95": 0.389,
+    "kesinlik": 0.7249,
+    "yakalama": 0.6065
+  },
+  "kural": {
+    "guven": 0.2,
+    "gerekli": 2,
+    "pencere": 3,
+    "buyume": 1.25
+  },
+  "tek_kare_kurali": {
+    "guven": 0.45,
+    "gerekli": 1,
+    "pencere": 1,
+    "buyume": 1.0
+  },
+  "ayar": {
+    "ardisik": {
+      "yangin_dizisi": 90,
+      "yakalama": 0.5222222222222223,
+      "dumansiz_bolum": 74,
+      "yanlis_alarm": 0.0945945945945946,
+      "ortanca_gecikme_kare": 2,
+      "ortanca_gecikme_dakika": 0.9
+    },
+    "tek_kare": {
+      "yangin_dizisi": 90,
+      "yakalama": 0.5333333333333333,
+      "dumansiz_bolum": 74,
+      "yanlis_alarm": 0.08108108108108109,
+      "ortanca_gecikme_kare": 1.0,
+      "ortanca_gecikme_dakika": 0.0
+    }
+  },
+  "test": {
+    "ardisik": {
+      "yangin_dizisi": 166,
+      "yakalama": 0.7469879518072289,
+      "dumansiz_bolum": 192,
+      "yanlis_alarm": 0.09375,
+      "ortanca_gecikme_kare": 3.0,
+      "ortanca_gecikme_dakika": 2.0
+    },
+    "tek_kare": {
+      "yangin_dizisi": 166,
+      "yakalama": 0.7530120481927711,
+      "dumansiz_bolum": 192,
+      "yanlis_alarm": 0.171875,
+      "ortanca_gecikme_kare": 1,
+      "ortanca_gecikme_dakika": 0.2
+    }
+  },
+  "test_kaynak": {
+    "hpwren": {
+      "ardisik": {
+        "yangin_dizisi": 77,
+        "yakalama": 0.7792207792207793,
+        "dumansiz_bolum": 76,
+        "yanlis_alarm": 0.06578947368421052,
+        "ortanca_gecikme_kare": 3.0,
+        "ortanca_gecikme_dakika": 3.0
+      },
+      "tek_kare": {
+        "yangin_dizisi": 77,
+        "yakalama": 0.6753246753246753,
+        "dumansiz_bolum": 76,
+        "yanlis_alarm": 0.07894736842105263,
+        "ortanca_gecikme_kare": 1.5,
+        "ortanca_gecikme_dakika": 2.0
+      }
+    },
+    "sili": {
+      "ardisik": {
+        "yangin_dizisi": 89,
+        "yakalama": 0.7191011235955056,
+        "dumansiz_bolum": 116,
+        "yanlis_alarm": 0.11206896551724138,
+        "ortanca_gecikme_kare": 2.5,
+        "ortanca_gecikme_dakika": 0.7
+      },
+      "tek_kare": {
+        "yangin_dizisi": 89,
+        "yakalama": 0.8202247191011236,
+        "dumansiz_bolum": 116,
+        "yanlis_alarm": 0.23275862068965517,
+        "ortanca_gecikme_kare": 0,
+        "ortanca_gecikme_dakika": 0.0
+      }
+    }
+  }
+}

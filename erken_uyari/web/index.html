@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orman Yangını Erken Uyarı</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header>
+  <div><h1>Orman Yangını Erken Uyarı</h1></div>
+  <button class="dugme" id="yeni" hidden>Yeni görüntü yükle</button>
+</header>
+<main>
+  <section id="giris">
+    <p class="hata" id="hata" role="alert" hidden></p>
+    <div id="birak">
+      <strong>Kamera görüntüsünü yükle</strong>
+      <p>Bir video ya da aynı kameradan art arda çekilmiş fotoğraflar. Dosyaları buraya sürükleyebilirsin.</p>
+      <button class="dugme koyu" id="sec">Video veya fotoğraf seç</button>
+      <input type="file" id="dosya" accept="video/*,image/*" multiple hidden>
+    </div>
+    <div id="ornek-alani" hidden><h2>Ya da bir örnekle dene</h2><div id="ornekler"></div></div>
+  </section>
+
+  <section id="bekleme" aria-live="polite" hidden>
+    <strong id="bekleme-yazi"></strong><span class="cubuk"><i id="ilerleme"></i></span>
+  </section>
+
+  <section id="olay" hidden>
+    <div class="ust">
+      <div class="goruntu">
+        <div class="sahne" id="sahne"><img id="buyuk" alt=""></div>
+        <div class="alt"><div><strong id="ad"></strong><span id="kare-ad"></span></div><button class="dugme koyu" id="oynat">Baştan oynat</button></div>
+      </div>
+      <aside>
+        <div id="durum" aria-live="polite"><strong id="durum-ad"></strong><span id="durum-neden"></span></div>
+        <div class="ayrinti">
+          <div id="yakin-alani"><h2>Yakın plan</h2><div id="yakin"><img alt="Dumanın görüldüğü yerin yakın görüntüsü"></div></div>
+          <dl id="ayrintilar">
+            <dt>İlk görüldüğü an</dt><dd id="ilk"></dd>
+            <dt>Alarm anı</dt><dd id="alarm-ani"></dd>
+            <dt>Kapladığı alan</dt><dd id="alan"></dd>
+            <dt>İlk görüldüğüne göre</dt><dd id="buyume"></dd>
+          </dl>
+          <div class="soru" id="soru">
+            <h2>Bu gerçekten duman mı?</h2>
+            <div><button class="dugme" data-cevap="duman">Evet, duman</button><button class="dugme" data-cevap="yanlis">Yanlış alarm</button></div>
+            <p id="cevap-notu" aria-live="polite"></p>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <div class="serit"><h2 class="buyuk">Kare kare</h2><div id="kareler"></div></div>
+  </section>
+</main>
+<script src="uygulama.js"></script>
+</body>
+</html>
